@@ -1,260 +1,347 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#68232f">
-
     <meta name="description" content="MG Shirtex Ltd. - 16 Days of Activism 2026. Together for a safe, respectful and violence-free workplace.">
-
+    <meta property="og:title" content="16 Days of Activism 2026 | MG SHIRTEX LTD.">
+    <meta property="og:description" content="Together for a safe, respectful and violence-free workplace.">
+    <meta property="og:type" content="website">
     <title>16 Days of Activism 2026 | MG SHIRTEX LTD.</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --wine: #68232f;
+            --wine-dark: #421721;
+            --wine-deep: #2c1117;
+            --gold: #d8a15d;
+            --blush: #f4e1e2;
+            --paper: #fbf7f6;
+            --ink: #2f2023;
+            --muted: #6b595e;
+            --line: #eddcdc;
+            --radius: 18px;
+            --shadow: 0 10px 30px rgba(66, 23, 33, 0.10);
         }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
         body {
-            font-family: Arial, "Noto Sans Bengali", sans-serif;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            background: var(--paper);
+            color: var(--ink);
+            font-family: Inter, "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.6;
             -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-        }
-        
-        .company-name {
-            font-size: clamp(18px, 3vw, 27px);
-            font-weight: 800;
-            letter-spacing: 0.5px;
-            line-height: 1.4;
-        }
-        
-        .slogan {
-            font-size: clamp(26px, 4vw, 38px);
-            line-height: 1.35;
-            font-weight: 800;
         }
 
-        /* Header */
-        header {
-            background: linear-gradient(135deg, #68232f, #421721);
-            color: #ffffff;
-            padding: 25px 20px;
+        .container {
+            width: 100%;
+            max-width: 680px;
+            margin: 0 auto;
+            padding-left: max(16px, env(safe-area-inset-left));
+            padding-right: max(16px, env(safe-area-inset-right));
+        }
+
+        /* Header + hero */
+        .hero {
+            background: linear-gradient(155deg, var(--wine) 0%, var(--wine-dark) 70%, var(--wine-deep) 100%);
+            color: #fff;
             text-align: center;
-            border-bottom: 4px solid #d8a15d;
+            padding: calc(18px + env(safe-area-inset-top)) 0 76px;
         }
 
-        .company-name {
-            font-size: 27px;
-            font-weight: 800;
-            letter-spacing: 1.5px;
+        .brand {
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
         }
+
+        .company-name { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.08em; }
 
         .partner-name {
-            margin-top: 7px;
-            font-size: 13px;
-            letter-spacing: 2px;
+            margin-top: 2px;
             color: #f5d9d7;
+            font-size: 0.68rem;
             font-weight: 600;
-        }
-
-        .divider {
-            width: 65px;
-            height: 3px;
-            background: #d8a15d;
-            margin: 14px auto 0;
-            border-radius: 5px;
-        }
-
-        /* Main Content */
-        main {
-            flex: 1;
-            width: 100%;
-            max-width: 1000px;
-            margin: auto;
-            padding: 42px 20px 50px;
-            text-align: center;
+            letter-spacing: 0.18em;
         }
 
         .campaign-label {
             display: inline-block;
-            background: #f4e1e2;
-            color: #68232f;
-            padding: 8px 20px;
-            border-radius: 30px;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 1.5px;
+            margin-top: 24px;
+            padding: 6px 14px;
+            border: 1px solid rgba(216, 161, 93, 0.7);
+            border-radius: 999px;
+            color: #f6d3a5;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
         }
 
-        .slogan {
-            max-width: 750px;
-            margin: 22px auto 12px;
-            color: #68232f;
-            font-size: clamp(25px, 4vw, 38px);
-            line-height: 1.3;
+        h1 {
+            max-width: 600px;
+            margin: 16px auto 0;
+            font-size: clamp(1.7rem, 7.4vw, 2.5rem);
             font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            text-wrap: balance;
         }
 
         .subtitle {
-            max-width: 700px;
-            margin: 0 auto 28px;
-            color: #705e63;
-            font-size: 16px;
-            line-height: 1.8;
+            max-width: 520px;
+            margin: 14px auto 0;
+            color: #f3e3e4;
+            font-size: 0.95rem;
+            text-wrap: balance;
+        }
+
+        .subtitle span { display: block; }
+        .subtitle span + span { margin-top: 4px; color: #dcc3c7; font-size: 0.875rem; }
+
+        main { flex: 1 0 auto; padding-bottom: 32px; }
+
+        .card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
         }
 
         /* E-card */
-        .ecard-wrapper {
-            max-width: 650px;
-            margin: 0 auto;
-            padding: 12px;
-            background: #ffffff;
-            border-radius: 18px;
-            border: 1px solid #efd5d5;
-            box-shadow: 0 12px 35px rgba(104, 35, 47, 0.12);
+        .ecard-wrapper { position: relative; margin-top: -52px; padding: 8px; }
+
+        .ecard-link { display: block; border-radius: 12px; overflow: hidden; }
+
+        .ecard { display: block; width: 100%; height: auto; }
+
+        .ecard-fallback {
+            display: none;
+            padding: 56px 20px;
+            border-radius: 12px;
+            background: var(--blush);
+            color: var(--wine);
+            text-align: center;
+            font-weight: 600;
         }
 
-        .ecard {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 10px;
+        .ecard-wrapper.is-missing .ecard-link { display: none; }
+        .ecard-wrapper.is-missing .ecard-fallback { display: block; }
+
+        /* Date + progress */
+        .schedule { margin-top: 16px; padding: 18px; text-align: center; }
+
+        .campaign-date { color: var(--wine); font-size: 1rem; font-weight: 700; }
+
+        .status { margin-top: 2px; color: var(--muted); font-size: 0.85rem; }
+
+        .progress {
+            display: grid;
+            grid-template-columns: repeat(16, 1fr);
+            gap: 3px;
+            margin-top: 14px;
         }
 
-        .campaign-date {
-            margin-top: 24px;
-            color: #873d12;
-            font-size: 16px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
+        .progress i { height: 6px; border-radius: 3px; background: var(--blush); }
+        .progress i.done { background: var(--wine); }
+        .progress i.today { background: var(--gold); }
 
+        /* Commitments */
         .commitment {
-            margin-top: 12px;
-            color: #705e63;
-            font-size: 14px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 16px;
+            list-style: none;
         }
+
+        .commitment li {
+            padding: 14px 8px;
+            background: #fff;
+            border: 1px solid var(--line);
+            border-top: 3px solid var(--gold);
+            border-radius: 12px;
+            color: var(--wine);
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        /* Actions */
+        .actions { display: grid; gap: 10px; margin-top: 20px; }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 12px 18px;
+            border: 1.5px solid var(--wine);
+            border-radius: 12px;
+            font: inherit;
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+        }
+
+        .btn-primary { background: var(--wine); color: #fff; }
+        .btn-secondary { background: transparent; color: var(--wine); }
+        .btn:active { transform: scale(0.98); }
+
+        a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
         /* Footer */
         footer {
-            background: #351a20;
-            color: #ffffff;
+            flex-shrink: 0;
+            background: var(--wine-deep);
+            color: #fff;
             text-align: center;
-            padding: 24px 15px;
+            padding: 24px 0 calc(24px + env(safe-area-inset-bottom));
+            border-top: 4px solid var(--gold);
         }
 
-        .footer-company {
-            font-size: 16px;
-            font-weight: 700;
-            letter-spacing: 1px;
+        .footer-company { font-size: 0.95rem; font-weight: 700; letter-spacing: 0.08em; }
+        .footer-message { margin-top: 4px; color: #f2d8d9; font-size: 0.85rem; }
+        .footer-copyright { margin-top: 10px; color: #c9aeb2; font-size: 0.72rem; }
+
+        @media (min-width: 600px) {
+            .commitment { grid-template-columns: repeat(4, 1fr); }
+            .actions { grid-template-columns: 1fr 1fr; }
         }
 
-        .footer-message {
-            margin-top: 8px;
-            color: #f2d8d9;
-            font-size: 13px;
-        }
-
-        .footer-copyright {
-            margin-top: 12px;
-            color: #c9aeb2;
-            font-size: 11px;
-        }
-
-        /* Responsive */
-        @media (max-width: 600px) {
-            header {
-                padding: 22px 12px;
-            }
-
-            .company-name {
-                font-size: 22px;
-            }
-
-            .partner-name {
-                font-size: 11px;
-                letter-spacing: 1.3px;
-            }
-
-            main {
-                padding: 32px 15px 40px;
-            }
-
-            .subtitle {
-                font-size: 14px;
-            }
-
-            .ecard-wrapper {
-                padding: 7px;
-                border-radius: 12px;
-            }
-
-            .campaign-date {
-                font-size: 14px;
-            }
+        @media (prefers-reduced-motion: reduce) {
+            .btn:active { transform: none; }
         }
     </style>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="company-name">MG SHIRTEX LTD.</div>
-        <div class="partner-name">BETTER WORK BANGLADESH</div>
-        <div class="divider"></div>
+    <header class="hero">
+        <div class="container">
+            <div class="brand">
+                <div class="company-name">MG SHIRTEX LTD.</div>
+                <div class="partner-name">BETTER WORK BANGLADESH</div>
+            </div>
+
+            <div class="campaign-label">16 DAYS OF ACTIVISM · 2026</div>
+
+            <h1>Together for a Safe, Respectful &amp; <span style="white-space:nowrap">Violence-Free</span> Workplace</h1>
+
+            <p class="subtitle">
+                <span lang="bn">সম্মান, সমতা ও নিরাপত্তা নিশ্চিত করতে আমাদের সম্মিলিত অঙ্গীকার।</span>
+                <span>Let's stand together to prevent violence and harassment.</span>
+            </p>
+        </div>
     </header>
 
-    <!-- Main Campaign Section -->
-    <main>
+    <main class="container">
 
-        <div class="campaign-label">
-            16 DAYS OF ACTIVISM · 2026
+        <figure class="card ecard-wrapper" id="ecardBox">
+            <a class="ecard-link" href="assets/Ecard.png" target="_blank" rel="noopener">
+                <img class="ecard" id="ecard" src="assets/Ecard.png"
+                     alt="16 Days of Activism 2026 Campaign E-card" decoding="async">
+            </a>
+            <div class="ecard-fallback">Campaign e-card is unavailable right now.</div>
+        </figure>
+
+        <section class="card schedule" aria-label="Campaign dates">
+            <div class="campaign-date">25 November – 10 December 2026</div>
+            <p class="status" id="status">16-day awareness campaign</p>
+            <div class="progress" id="progress" aria-hidden="true"></div>
+        </section>
+
+        <ul class="commitment" aria-label="Our commitments">
+            <li>Safe Workplace</li>
+            <li>Respect</li>
+            <li>Equality</li>
+            <li>Dignity</li>
+        </ul>
+
+        <div class="actions">
+            <button type="button" class="btn btn-primary" id="shareBtn">Share Campaign</button>
+            <a class="btn btn-secondary" id="downloadBtn" href="assets/Ecard.png"
+               download="MG-Shirtex-16-Days-2026.png">Download E-card</a>
         </div>
-
-        <h1 class="slogan">
-            Together for a Safe, Respectful & Violence-Free Workplace
-        </h1>
-
-        <p class="subtitle">
-            সম্মান, সমতা ও নিরাপত্তা নিশ্চিত করতে আমাদের সম্মিলিত অঙ্গীকার।
-            <br>
-            Let's stand together to prevent violence and harassment.
-        </p>
-
-        <!-- Campaign E-card -->
-        <div class="ecard-wrapper">
-            <img
-                class="ecard"
-                src="assets/Ecard.png"
-                alt="16 Days of Activism 2026 Campaign E-card"
-            >
-        </div>
-
-        <div class="campaign-date">
-            25 November – 10 December 2026
-        </div>
-
-        <p class="commitment">
-            Safe Workplace | Respect | Equality | Dignity
-        </p>
 
     </main>
 
-    <!-- Footer -->
     <footer>
-        <div class="footer-company">MG SHIRTEX LTD.</div>
-
-        <div class="footer-message">
-            Together, We Can Make a Difference.
-        </div>
-
-        <div class="footer-copyright">
-            16 Days of Activism 2026 | Awareness Campaign
+        <div class="container">
+            <div class="footer-company">MG SHIRTEX LTD.</div>
+            <div class="footer-message">Together, We Can Make a Difference.</div>
+            <div class="footer-copyright">16 Days of Activism 2026 | Awareness Campaign</div>
         </div>
     </footer>
+
+    <script>
+    (function () {
+        // E-card fallback
+        var img = document.getElementById('ecard');
+        function missing() {
+            document.getElementById('ecardBox').classList.add('is-missing');
+            document.getElementById('downloadBtn').style.display = 'none';
+        }
+        img.addEventListener('error', missing);
+        if (img.complete && img.naturalWidth === 0) missing();
+
+        // Campaign day, calculated on Bangladesh time (UTC+6)
+        var DAY = 86400000;
+        var today = Math.floor((Date.now() + 6 * 3600000) / DAY);
+        var start = Date.UTC(2026, 10, 25) / DAY;
+        var day = today - start + 1;
+        var status = document.getElementById('status');
+
+        if (day < 1) {
+            var left = 1 - day;
+            status.textContent = 'Starts in ' + left + (left === 1 ? ' day' : ' days');
+        } else if (day <= 16) {
+            status.textContent = 'Day ' + day + ' of 16';
+        } else {
+            status.textContent = 'Our commitment continues all year';
+        }
+
+        var bar = document.getElementById('progress');
+        for (var i = 1; i <= 16; i++) {
+            var step = document.createElement('i');
+            if (i < day) step.className = 'done';
+            else if (i === day) step.className = 'today';
+            bar.appendChild(step);
+        }
+
+        // Native share sheet, with copy-link fallback
+        var share = document.getElementById('shareBtn');
+        function flash(text) {
+            share.textContent = text;
+            setTimeout(function () { share.textContent = 'Share Campaign'; }, 2000);
+        }
+        function copy() {
+            if (!navigator.clipboard) return flash('Copy the link from the address bar');
+            navigator.clipboard.writeText(location.href).then(
+                function () { flash('Link copied'); },
+                function () { flash('Copy the link from the address bar'); }
+            );
+        }
+        share.addEventListener('click', function () {
+            if (!navigator.share) return copy();
+            navigator.share({ title: document.title, url: location.href })
+                .catch(function (e) { if (e.name !== 'AbortError') copy(); });
+        });
+    })();
+    </script>
 
 </body>
 </html>
