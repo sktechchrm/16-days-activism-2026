@@ -19,11 +19,21 @@
 
         body {
             font-family: Arial, "Noto Sans Bengali", sans-serif;
-            background: #fff8f7;
-            color: #342329;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+        
+        .company-name {
+            font-size: clamp(18px, 3vw, 27px);
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            line-height: 1.4;
+        }
+        
+        .slogan {
+            font-size: clamp(26px, 4vw, 38px);
+            line-height: 1.35;
+            font-weight: 800;
         }
 
         /* Header */
